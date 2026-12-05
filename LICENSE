@@ -1,0 +1,27 @@
+Copyright (c) 2026 Arslan Labs. All rights reserved.
+
+Bloomguard, including its name, logo, characters, artwork, screenshots,
+animations, text, audio and any other material in this repository
+(the "Material"), is proprietary. No license is granted.
+
+You MAY view the Material on GitHub and link to this repository.
+
+You may NOT, without prior written permission from Arslan Labs:
+  1. copy, modify, redistribute, sell or publish the Material or any part
+     of it;
+  2. use the Material, in whole or in part, to train, fine-tune, evaluate
+     or prompt any artificial intelligence or machine learning system, or
+     include it in any dataset;
+  3. use the Material, by any means including AI tools, to create a game,
+     app or other work that imitates Bloomguard's name, characters,
+     artwork or presentation;
+  4. remove or alter this notice.
+
+The game's source code is not published and is not part of this
+repository.
+
+Third-party components used by the game remain under their own licenses
+(Godot Engine: MIT; Fredoka font: SIL Open Font License 1.1;
+Kenney assets: CC0).
+
+Contact: arslanlabs.dev@gmail.com
