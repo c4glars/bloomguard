@@ -11,7 +11,7 @@ Summon plants onto garden beds, merge identical plants to make them bloom strong
   <img src="images/gameplay.gif" width="300" alt="Gameplay">
 </p>
 
-> **Play in your browser:** _link coming soon (itch.io)_
+> ▶️ **[Play in your browser](https://c4glars.github.io/bloomguard/)** (phone or desktop, no install; first load ~40 MB)
 > **Platforms:** Android (closed testing), Web · iOS planned
 > **Studio:** Arslan Labs · Source code is private (commercial project); this repository is a showcase.
 
